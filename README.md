@@ -21,13 +21,13 @@ site ou auteur MdN
 
 ## 20/11/2026 - Les nouveautés de JavaScript
 - **Source** : Specifying JavaScript. site ou auteur TC39
--**Ce que j'ai appris** : Le TC39 d'Ecma International est un groupe de développeurs JavaScript, d'implémenteurs, d'universitaires et d'autres, qui collaborent avec la communauté pour maintenir et faire évoluer la définition de JavaScript.
+- **Ce que j'ai appris** : Le TC39 d'Ecma International est un groupe de développeurs JavaScript, d'implémenteurs, d'universitaires et d'autres, qui collaborent avec la communauté pour maintenir et faire évoluer la définition de JavaScript.
 - **Pourquoi c'est utile pour un développeur web** : savoir qui collaborent avec la communauté pour maintenir et faire évoluer la définition de JavaScript.
 - **Ce que je vais faire ou vérifier** :
 
 ## 30/11/2026 - L’injection et le XSS 
 - **Source** : https://top10.owasp.org/2025/A05_2025-Injection/
 - **Site ou auteurs** OWASP
--**Ce que j'ai appris** :une injection, c’est une donnée envoyée par l’utilisateur qui est interprétée comme une commande (SQL, système, HTML ou JavaScript) ; le XSS en est une forme, dans le navigateur.
+- **Ce que j'ai appris** :une injection, c’est une donnée envoyée par l’utilisateur qui est interprétée comme une commande (SQL, système, HTML ou JavaScript) ; le XSS en est une forme, dans le navigateur.
 - **Pourquoi c'est utile pour un développeur web** :Une vulnérabilité d’injection est une faille d’application qui permet à un interprète d’envoyer des entrées utilisateur non fiables à un interpréteur (par exemple un navigateur, une base de données, la ligne de commande) et pousse l’interpréteur à exécuter certaines parties de cette entrée sous forme de commandes.
 - **Ce que je vais faire ou vérifier** :
