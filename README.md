@@ -31,3 +31,11 @@ site ou auteur MdN
 - **Ce que j'ai appris** :une injection, c’est une donnée envoyée par l’utilisateur qui est interprétée comme une commande (SQL, système, HTML ou JavaScript) ; le XSS en est une forme, dans le navigateur.
 - **Pourquoi c'est utile pour un développeur web** :Une vulnérabilité d’injection est une faille d’application qui permet à un interprète d’envoyer des entrées utilisateur non fiables à un interpréteur (par exemple un navigateur, une base de données, la ligne de commande) et pousse l’interpréteur à exécuter certaines parties de cette entrée sous forme de commandes.
 - **Ce que je vais faire ou vérifier** :
+
+
+## 04/12/2026 - Les données stockées dans le navigateur
+- **Source** [Fiche de triche de sécurité HTML5](https://cheatsheetseries.owasp.org/cheatsheets/HTML5_Security_Cheat_Sheet.html)
+- **Site ou auteur**OWASP
+- **Se que j'ai appris** Le stockage Web (ou hors ligne) dépend du navigateur et peut être consulté directement par quiconque possède des droits d'accès sur l'appareil, ce qui contourne l'authentification de l'application.
+- **Pourquoi c'est utile pour un développeur web** Cela évite les failles de sécurité en rappelant qu'il ne faut jamais faire confiance au stockage côté client ni y enregistrer de données sensibles.
+- **Ce que je vais faire ou vérifier** : Verifier le stockage des donné sensibles
