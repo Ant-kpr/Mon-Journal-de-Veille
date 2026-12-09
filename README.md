@@ -22,8 +22,10 @@ site ou auteur MdN
 ## 20/11/2026 - Les nouveautés de JavaScript
 - **Source** : Specifying JavaScript. site ou auteur TC39
 - **Ce que j'ai appris** : Le TC39 d'Ecma International est un groupe de développeurs JavaScript, d'implémenteurs, d'universitaires et d'autres, qui collaborent avec la communauté pour maintenir et faire évoluer la définition de JavaScript.
-- **Pourquoi c'est utile pour un développeur web** : savoir qui collaborent avec la communauté pour maintenir et faire évoluer la définition de JavaScript.
+- **Pourquoi c'est utile pour un développeur web** : il est utile de savoir qui collaborent avec la communauté pour maintenir et faire évoluer la définition de JavaScript.
 - **Ce que je vais faire ou vérifier** :
+
+  <sub> edité le 09/12/2026</sub>
 
 ## 30/11/2026 - L’injection et le XSS 
 - **Source** : https://top10.owasp.org/2025/A05_2025-Injection/
