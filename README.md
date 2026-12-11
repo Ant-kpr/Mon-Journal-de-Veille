@@ -41,3 +41,12 @@ site ou auteur MdN
 - **Se que j'ai appris** Le stockage Web (ou hors ligne) dépend du navigateur et peut être consulté directement par quiconque possède des droits d'accès sur l'appareil, ce qui contourne l'authentification de l'application.
 - **Pourquoi c'est utile pour un développeur web** Cela évite les failles de sécurité en rappelant qu'il ne faut jamais faire confiance au stockage côté client ni y enregistrer de données sensibles.
 - **Ce que je vais faire ou vérifier** : Verifier le stockage des donné sensibles
+
+
+## 11/12/2026 — Une page en HTTPS qui appelle une API
+
+- **Source** : [Alertes de sécurité]([adresse](https://cert.cyber.gouv.fr/alerte/)) — Cert-FR
+Ce que j'ai appris : Le site CERT-FR, rattaché à l'ANSSI, publie des alertes sur les failles de sécurité qui peuvent toucher les logiciels, les serveurs et les applications. Ces failles peuvent permettre à des pirates d'accéder à des données ou d'exécuter du code à distance. Le site indique également les correctifs et les mesures à prendre pour se protéger.
+- **Pourquoi c'est utile pour un développeur web** : Cela permet de connaître les failles de sécurité qui peuvent toucher les technologies utilisées dans ses projets et de mieux protéger les données des utilisateurs.
+- **Ce que je vais faire ou vérifier** : Consulter régulièrement les alertes du CERT-FR et vérifier que les dépendances de mes projets (JavaScript, Node.js, PHP…) sont à jour.
+
