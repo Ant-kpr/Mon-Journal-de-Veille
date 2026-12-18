@@ -1,5 +1,5 @@
 <!-- Modèle d'une entrée du journal de veille : copiez ce bloc en haut de README.md à chaque veille. -->
-# mon journal de veille
+# Mon journal de veille
 
 ## 6/11/2026 — GitHub et journal de veille
 https://www.google.com
@@ -50,3 +50,10 @@ Ce que j'ai appris : Le site CERT-FR, rattaché à l'ANSSI, publie des alertes s
 - **Pourquoi c'est utile pour un développeur web** : Cela permet de connaître les failles de sécurité qui peuvent toucher les technologies utilisées dans ses projets et de mieux protéger les données des utilisateurs.
 - **Ce que je vais faire ou vérifier** : Consulter régulièrement les alertes du CERT-FR et vérifier que les dépendances de mes projets (JavaScript, Node.js, PHP…) sont à jour.
 
+## 18/12/2026 Les versions de Node.js : que veut dire LTS ?
+
+- **Source** : [Node.js Releases](https://nodejs.org/en/about/previous-releases)
+-  Node.js
+- **Ce que j'ai appris** : J'ai appris que les versions majeures de Node.js restent Current pendant 6 mois et que les versions LTS sont maintenues pendant 30 mois. La version 24 porte le nom de code Krypton.
+- **Pourquoi c'est utile pour un développeur web** : Cela permet de travailler avec une version stable et maintenue de Node.js, tout en évitant les problèmes de compatibilité et de sécurité.
+- **Ce que je vais faire ou vérifier** : Je vais vérifier régulièrement la version de Node.js que j'utilise et privilégier une version LTS pour mes projets, afin de bénéficier des mises à jour et des correctifs de sécurité.
